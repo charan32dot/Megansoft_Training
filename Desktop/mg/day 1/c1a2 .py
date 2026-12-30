@@ -4,7 +4,6 @@ def register_skill(skill, user_skills=None):
 
     if user_skills is None:
         user_skills = []
-
     user_skills.append(skill)
 
     return user_skills

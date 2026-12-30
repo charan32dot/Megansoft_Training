@@ -1,0 +1,14 @@
+import copy
+
+old = {
+    "product": "Laptop",
+    "prices": [20000, 25000]
+}
+
+new = copy.copy(old)
+
+new["product"] = "Gaming Laptop"
+new["prices"].append(30000)
+
+print("Old inventory:", old)
+print("New inventory:", new)
